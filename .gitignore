@@ -15,3 +15,7 @@
 *.sx32fsl
 *.wx64fsl
 *.wx32fsl
+2026/.vscode/alive/fasl/tmp.lisp
+inputs
+advent-of-code.code-workspace
+2026/.vscode/alive/repl-history.json
